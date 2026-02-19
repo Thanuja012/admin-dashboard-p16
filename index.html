@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1> My Blog</h1>
+  <p>Posts loaded from JSON + Category Filters</p>
+</header>
+
+<!-- Category Buttons -->
+<div class="categories" id="categoryButtons"></div>
+
+<!-- Blog Posts -->
+<div class="posts" id="posts"></div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closePost()">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalBody"></p>
+    <p class="tag" id="modalCategory"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
